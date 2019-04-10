@@ -1,5 +1,4 @@
-Commands
-***
+**Commands**
 
 docker build -t <app_nam>
 
@@ -10,7 +9,8 @@ docker ps
 docker stop <app_name>
 
 
-AWS
+**AWS**
+
 ssh -i <path to .pem file> <user-name>@<public DNS>
 
 aws ecr get-login --region <my-region>
